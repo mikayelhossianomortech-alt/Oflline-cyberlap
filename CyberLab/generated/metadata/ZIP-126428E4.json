@@ -1,0 +1,24 @@
+{
+  "id": "ZIP-126428E4",
+  "title": "Underground Hacker Cache",
+  "category": "Password Cracking \u2014 ZIP",
+  "difficulty": "Medium",
+  "points": 250,
+  "zip_path": "/home/claude/CyberLab/challenges/../generated/ZIP-126428E4.zip",
+  "flag_hash": "aa6a64449a0bd054bb196e627cf767521919036a69d6796558da2a06b0881d56",
+  "description": "A cache belonging to a known threat actor was seized by cyber-police.\nThe evidence archive is password-locked. Your job: open it,\nextract the flag, and confirm the attacker's identity.\n\nA password-protected ZIP archive has been generated at:\n  /home/claude/CyberLab/challenges/../generated/ZIP-126428E4.zip\n\nYour mission is to crack the password, extract secret.txt,\nand submit the FLAG{{...}} token found inside.",
+  "hints": [
+    "The password is numeric only \u2014 5-6 digit numeric password (up to 1 000 000 combinations).",
+    "Use fcrackzip with the -b (brute-force) flag and -c 1 (digits only).",
+    "John the Ripper: first run zip2john, then john with --format=pkzip.",
+    "After cracking, extract with: unzip -P <password> ZIP-126428E4.zip",
+    "The flag format is FLAG{xxxx_xxxx_xxxx_xxxx}."
+  ],
+  "tools": {
+    "fcrackzip": "Fast ZIP brute-forcer \u2014 apt install fcrackzip",
+    "john": "John the Ripper \u2014 zip2john + john --format=pkzip",
+    "unzip": "Standard extraction \u2014 unzip -P <password> file.zip",
+    "7zip": "Alternative extractor \u2014 7z x -p<password> file.zip"
+  },
+  "created_at": "2026-05-28T05:42:28.252501+00:00"
+}

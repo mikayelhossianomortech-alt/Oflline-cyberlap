@@ -1,0 +1,24 @@
+{
+  "id": "ZIP-B8435CC7",
+  "title": "Abandoned Research Station Log",
+  "category": "Password Cracking \u2014 ZIP",
+  "difficulty": "Hard",
+  "points": 500,
+  "zip_path": "/home/claude/CyberLab/challenges/../generated/ZIP-B8435CC7.zip",
+  "flag_hash": "af1f7e49ba3e8901170b39cfea83d8e3ce305ce5dc09d3bb356153bcced92c1a",
+  "description": "Logs recovered from the abandoned Arctic research station SIGMA-7.\nThe final entry is encrypted. Crack the archive to read the last words\nof Dr. Vasquez and recover the emergency beacon flag.\n\nA password-protected ZIP archive has been generated at:\n  /home/claude/CyberLab/challenges/../generated/ZIP-B8435CC7.zip\n\nYour mission is to crack the password, extract secret.txt,\nand submit the FLAG{{...}} token found inside.",
+  "hints": [
+    "The password is numeric only \u2014 7-8 digit numeric password (up to 100 000 000 combinations).",
+    "Use fcrackzip with the -b (brute-force) flag and -c 1 (digits only).",
+    "John the Ripper: first run zip2john, then john with --format=pkzip.",
+    "After cracking, extract with: unzip -P <password> ZIP-B8435CC7.zip",
+    "The flag format is FLAG{xxxx_xxxx_xxxx_xxxx}."
+  ],
+  "tools": {
+    "fcrackzip": "Fast ZIP brute-forcer \u2014 apt install fcrackzip",
+    "john": "John the Ripper \u2014 zip2john + john --format=pkzip",
+    "unzip": "Standard extraction \u2014 unzip -P <password> file.zip",
+    "7zip": "Alternative extractor \u2014 7z x -p<password> file.zip"
+  },
+  "created_at": "2026-05-28T05:42:28.256406+00:00"
+}

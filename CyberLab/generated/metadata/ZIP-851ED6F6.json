@@ -1,0 +1,24 @@
+{
+  "id": "ZIP-851ED6F6",
+  "title": "Spy Agency Dossier",
+  "category": "Password Cracking \u2014 ZIP",
+  "difficulty": "Easy",
+  "points": 100,
+  "zip_path": "/home/claude/CyberLab/challenges/../generated/ZIP-851ED6F6.zip",
+  "flag_hash": "1f9fa317af2723ff9f64fbb548ffefd7ecf1ea3466dcf87cde6d52a43e7712e7",
+  "description": "A dossier belonging to a field agent was seized at the border.\nThe file is protected. Break in and extract the mission flag\nto identify the double agent.\n\nA password-protected ZIP archive has been generated at:\n  /home/claude/CyberLab/challenges/../generated/ZIP-851ED6F6.zip\n\nYour mission is to crack the password, extract secret.txt,\nand submit the FLAG{{...}} token found inside.",
+  "hints": [
+    "The password is numeric only \u2014 4-digit numeric PIN (10 000 combinations).",
+    "Use fcrackzip with the -b (brute-force) flag and -c 1 (digits only).",
+    "John the Ripper: first run zip2john, then john with --format=pkzip.",
+    "After cracking, extract with: unzip -P <password> ZIP-851ED6F6.zip",
+    "The flag format is FLAG{xxxx_xxxx_xxxx_xxxx}."
+  ],
+  "tools": {
+    "fcrackzip": "Fast ZIP brute-forcer \u2014 apt install fcrackzip",
+    "john": "John the Ripper \u2014 zip2john + john --format=pkzip",
+    "unzip": "Standard extraction \u2014 unzip -P <password> file.zip",
+    "7zip": "Alternative extractor \u2014 7z x -p<password> file.zip"
+  },
+  "created_at": "2026-05-28T05:42:28.240120+00:00"
+}
